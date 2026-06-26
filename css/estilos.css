@@ -1,0 +1,283 @@
+/* Variables de color para diseño armónico */
+:root {
+    --cafe-oscuro: #442020;
+    --cafe-medio: #6d4c41;
+    --cafe-claro: #d7ccc8;
+    --crema: #f5f5f6;
+    --blanco: #ffffff;
+    --texto: #333333;
+    --sombra: rgba(0, 0, 0, 0.1);
+}
+
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--crema);
+    color: var(--texto);
+    line-height: 1.6;
+}
+
+/* Header y Navegación */
+header {
+    background-color: var(--cafe-oscuro);
+    color: var(--blanco);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 5px var(--sombra);
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 15px 20px;
+}
+
+header h1 {
+    font-size: 1.5rem;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo {
+    width: 45px;
+    height: auto;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: var(--blanco);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: var(--cafe-claro);
+}
+
+/* Secciones generales */
+.seccion {
+    padding: 60px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.bg-claro {
+    background-color: var(--blanco);
+    border-radius: 10px;
+    box-shadow: 0 4px 6px var(--sombra);
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: var(--cafe-oscuro);
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2rem;
+}
+
+/* Banner */
+.banner {
+    background-color: var(--cafe-medio);
+    /* Si tienes la imagen, descomenta la siguiente línea y elimina el color sólido */
+    background-image: url('../img/banner.jpg');
+    color: var(--blanco);
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.banner h2 {
+    color: var(--blanco);
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.banner p {
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+}
+
+/* Botones */
+.btn-primary {
+    display: inline-block;
+    background-color: var(--cafe-oscuro);
+    color: var(--blanco);
+    padding: 10px 25px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn-primary:hover {
+    background-color: #5c3a21;
+    transform: scale(1.05);
+}
+
+/* Productos (Flexbox) */
+.productos-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+.producto-card {
+    background-color: var(--crema);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px var(--sombra);
+    width: 300px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.producto-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+.producto-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.producto-card h3 {
+    margin: 15px 0 10px;
+    color: var(--cafe-oscuro);
+}
+
+.producto-card p {
+    padding: 0 15px;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.precio {
+    display: block;
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: var(--cafe-medio);
+    margin: 15px 0;
+}
+
+/* Formulario y Registros */
+.contacto-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.formulario, .registros-container {
+    flex: 1;
+    min-width: 300px;
+    background: var(--blanco);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px var(--sombra);
+}
+
+.form-group {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: var(--cafe-oscuro);
+}
+
+.form-group input, .form-group select, .form-group textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+    outline: none;
+    border-color: var(--cafe-medio);
+    box-shadow: 0 0 5px var(--cafe-claro);
+}
+
+.btn-submit {
+    width: 100%;
+    font-size: 1.1rem;
+    margin-top: 10px;
+}
+
+/* Tarjetas de registros generadas por JS */
+.mensaje-vacio {
+    color: #888;
+    font-style: italic;
+}
+
+.solicitud-card {
+    background-color: var(--cafe-claro);
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    border-left: 5px solid var(--cafe-oscuro);
+}
+
+.solicitud-card h4 {
+    color: var(--cafe-oscuro);
+    margin-bottom: 5px;
+}
+
+.solicitud-card p {
+    font-size: 0.9rem;
+    margin: 2px 0;
+}
+
+/* Footer */
+footer {
+    background-color: var(--cafe-oscuro);
+    color: var(--blanco);
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* Responsive básico para móviles */
+@media (max-width: 768px) {
+    .header-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    nav ul {
+        margin-top: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .contacto-container {
+        flex-direction: column;
+    }
+}

@@ -1,0 +1,106 @@
+Se utiliza GitHub - Copilot dentro de VSCode con sugerencias de código en páginas HTML CSS y JS  realizando ajustes para tener mayor comprensión del código.
+Se utiliza Prompt para pedir ayuda al querer cambiar de posición el Header <h1> con el logo.png
+Prompt utilizado: "como puedo poner el logo.png apegado al <h1>?"
+Respuesta: "Revisando tu HTML y CSS para ofrecer la mejor forma de posicionar logo.png junto al h1.
+
+Encontré tu header: la forma más clara es agrupar el h1 y el img en un bloque flex para que queden juntos. Voy a ajustar el HTML y el CSS para que el logo quede apegado.
+
+✅ Listo. Ahora logo.png está junto al h1 dentro de un bloque .brand, con CSS flex y separación mínima.
+
+Si quieres el logo aún más pegado, ajusta gap: 10px; en .brand a gap: 5px; o gap: 0;."
+
+Líneas de código modificadas:
+
+index.html
+
+Antes: 
+<header>
+        <div class="header-container">
+            <img src="img/logo.png" alt="Logo de Café Universitario" class="logo">
+            <h1>Café Universitario</h1>
+            <nav>
+Después:
+<header>
+        <div class="header-container">
+            <div class="brand">
+                <img src="img/logo.png" alt="Logo de Café Universitario" class="logo">
+                <h1>Café Universitario</h1>
+            </div>
+
+estilo.css
+
+Antes:
+/* Header y Navegación */
+header {
+    background-color: var(--cafe-oscuro);
+    color: var(--blanco);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 5px var(--sombra);
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 15px 20px;
+}
+
+header h1 {
+    font-size: 1.5rem;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: var(--blanco);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: var(--cafe-claro);
+}
+
+/* Secciones generales */
+.seccion {
+    padding: 60px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.bg-claro {
+    background-color: var(--blanco);
+    border-radius: 10px;
+    box-shadow: 0 4px 6px var(--sombra);
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: var(--cafe-oscuro);
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2rem;
+}
+
+Después: Luego del header h1 se añade el .Brand y .logo
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo {
+    width: 45px;
+    height: auto;
+}

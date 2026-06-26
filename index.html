@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café Universitario | Tu pausa perfecta</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <div class="brand">
+                <img src="img/logo.png" alt="Logo de Café Universitario" class="logo">
+                <h1>Café Universitario</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#productos">Productos</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="inicio" class="banner">
+            <div class="banner-content">
+                <h2>El mejor café para tus horas de estudio</h2>
+                <p>Energía, sabor y el mejor ambiente al paso.</p>
+                <a href="#productos" class="btn-primary">Ver Productos</a>
+                </div>
+        </section>
+
+        <section id="nosotros" class="seccion">
+            <h2>Sobre Nosotros</h2>
+            <p>Somos un pequeño emprendimiento local dedicado a ofrecerte la mejor experiencia en café, pastelería y productos artesanales. Nacimos con la idea de ser el refugio perfecto para estudiantes y profesionales que buscan una pausa agradable en su día a día.</p>
+            <ul>
+                <li>Granos 100% arábica seleccionados.</li>
+                <li>Pastelería horneada diariamente.</li>
+                <li>Apoyo a productores locales.</li>
+            </ul>
+        </section>
+
+        <section id="productos" class="seccion bg-claro">
+            <h2>Nuestros Productos</h2>
+            <div class="productos-grid">
+                
+                <article class="producto-card">
+                    <img src="img/cafe1.jpg" alt="Café Espresso">
+                    <h3>Café Espresso</h3>
+                    <p>Intenso, aromático y con la espuma perfecta para despertar tus sentidos.</p>
+                    <span class="precio">$2.500</span>
+                </article>
+
+                <article class="producto-card">
+                    <img src="img/cafe2.jpg" alt="Capuccino Vainilla">
+                    <h3>Capuccino Vainilla</h3>
+                    <p>Espresso doble con leche texturizada, abundante espuma y un toque de vainilla.</p>
+                    <span class="precio">$3.200</span>
+                </article>
+
+                <article class="producto-card">
+                    <img src="img/postre1.jpg" alt="Muffin de Arándanos">
+                    <h3>Muffin de Arándanos</h3>
+                    <p>Esponjoso muffin horneado al día, relleno de arándanos y cubierta crujiente.</p>
+                    <span class="precio">$2.800</span>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="contacto" class="seccion">
+            <h2>Contacto y Solicitudes</h2>
+            <p>¿Deseas encargar algo o pedir más información? Completa el formulario.</p>
+            
+            <div class="contacto-container">
+                <form id="formSolicitud" class="formulario">
+                    <div class="form-group">
+                        <label for="nombre">Nombre completo:</label>
+                        <input type="text" id="nombre" name="nombre" required placeholder="Ej: Juan Pérez">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Correo electrónico:</label>
+                        <input type="email" id="email" name="email" required placeholder="juan@correo.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="telefono">Teléfono:</label>
+                        <input type="tel" id="telefono" name="telefono" required placeholder="+56 9 1234 5678">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="producto-interes">Producto de interés:</label>
+                        <select id="producto-interes" name="producto-interes" required>
+                            <option value="">-- Selecciona un producto --</option>
+                            <option value="Café Espresso">Café Espresso</option>
+                            <option value="Capuccino Vainilla">Capuccino Vainilla</option>
+                            <option value="Muffin de Arándanos">Muffin de Arándanos</option>
+                            <option value="Otros productos/Pastelería">Otros productos/Pastelería</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="comentario">Comentario o consulta:</label>
+                        <textarea id="comentario" name="comentario" rows="4" required placeholder="Escribe tu mensaje aquí..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-primary btn-submit">Enviar Solicitud</button>
+                </form>
+
+                <div class="registros-container">
+                    <h3>Solicitudes Registradas</h3>
+                    <div id="lista-solicitudes" class="lista-solicitudes">
+                        <p class="mensaje-vacio">Aún no hay solicitudes registradas.</p>
+                        </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Café Universitario. Todos los derechos reservados.</p>
+        <p>Visítanos en nuestras redes sociales.</p>
+        <p><a href="https://www.flaticon.es/stickers-gratis/taza-de-cafe" title="taza de café stickers">Agradecimientos para Gohsantosadrive - Flaticon por nuestro logo Taza de café</a></p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
